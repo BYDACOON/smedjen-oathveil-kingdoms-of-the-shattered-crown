@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OATHVEIL — Kingdoms of the Shattered Crown</title>
+<meta name="description" content="Et taktisk fantasy-rollespil i en åben, håndmalet 3D-verden. Op til seks spillere. Verden husker dine handlinger.">
+<style>
+:root{--ink:#f1e6cc;--dim:#b9a98a;--brass:#d8ac5c;--violet:#a774ff;--bg:#0d0a0c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'EB Garamond',serif;font-size:18px;line-height:1.6}
+h1,h2,h3,.cz{font-family:'Cinzel',Georgia,serif;letter-spacing:.08em;font-weight:400}
+a{color:var(--brass)}
+.hero{position:relative;min-height:92vh;display:flex;flex-direction:column;justify-content:center;padding:0 7vw;background:linear-gradient(90deg,rgba(10,6,10,.92) 0%,rgba(10,6,10,.55) 40%,rgba(10,6,10,.1) 75%),url(media/titel.png) center/cover}
+.hero:after{content:'';position:absolute;left:0;right:0;bottom:0;height:160px;background:linear-gradient(transparent,var(--bg))}
+.logo{font-size:clamp(48px,8vw,108px);letter-spacing:.16em;line-height:1;background:linear-gradient(#fff1c4,#e0a94f 50%,#8a5a1c);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #000)}
+.sub{letter-spacing:.32em;color:#e6d3a8;font-size:15px;margin:10px 0 4px}
+.pitch{max-width:560px;font-size:21px;font-style:italic;color:#e3d4b2;text-shadow:0 1px 3px #000}
+.play{display:inline-block;margin-top:28px;padding:16px 44px;font-family:'Cinzel',serif;font-size:22px;letter-spacing:.12em;text-decoration:none;color:#fff4d6;background:linear-gradient(#a8772e,#6e4a18 60%,#553810);border:1px solid #f0c878;border-radius:4px;box-shadow:0 0 0 3px #3a2810,0 8px 30px rgba(0,0,0,.6)}
+.play:hover{filter:brightness(1.2)}
+.tags{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}.tags span{font-size:13px;border:1px solid #6e4f26;padding:3px 10px;border-radius:20px;color:var(--dim);background:rgba(20,12,8,.6)}
+section{padding:70px 7vw;max-width:1300px;margin:0 auto}
+h2{color:var(--brass);font-size:30px;margin:0 0 18px}
+.vid{width:100%;border:1px solid #6e4f26;border-radius:6px;box-shadow:0 0 0 3px #2a1d10,0 20px 50px rgba(0,0,0,.6);background:#000}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.card{background:linear-gradient(#2a1d16,#17100c);border:1px solid #6e4f26;border-radius:6px;padding:22px;box-shadow:inset 0 0 30px rgba(0,0,0,.5)}
+.card h3{color:#f0d79c;margin:0 0 8px;font-size:18px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:16px}
+.gal figure{margin:0;border:1px solid #4a3418;border-radius:6px;overflow:hidden;background:#000}.gal img{width:100%;display:block}.gal figcaption{padding:8px 12px;font-size:14px;color:var(--dim);background:#140e0b}
+kbd{font-family:'Cinzel',serif;font-size:13px;border:1px solid #c69a4f;border-radius:3px;padding:1px 7px;background:#2a1d10;color:#ffe2a0}
+.how li{margin:6px 0}
+.status{font-size:15px;color:var(--dim)}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid #3a2a18;padding:6px 8px;text-align:left}th{color:#f0d79c;font-family:'Cinzel',serif;font-weight:400}
+footer{text-align:center;padding:40px;color:#7d705a;font-size:14px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="logo cz">OATHVEIL</div>
+  <div class="sub cz">KINGDOMS OF THE SHATTERED CROWN</div>
+  <p class="pitch">Verden husker dine handlinger. Dit selskab skriver historien. Et åbent, håndmalet fantasy-rollespil, hvor terrænet omkring dig bliver til en taktisk slagmark – alene eller med op til fem venner.</p>
+  <div><a class="play" href="../index.html">Spil nu</a></div>
+  <div class="tags"><span>Taktisk RPG</span><span>Åben 3D-verden</span><span>1–6 spillere online</span><span>Turbaseret kamp på terrænet</span><span>Browser · ingen installation</span></div>
+</header>
+
+<section>
+  <h2>Se det i aktion</h2>
+  <video class="vid" src="media/gameplay.webm" poster="media/kamp.png" controls muted playsinline></video>
+  <p class="status">Optaget direkte i spillet, prototype v0.1 (4. december 2026): titelvisning over Kobberbro, gåtur i byen og et røverbaghold, der folder sig ud til taktisk kamp.</p>
+</section>
+
+<section>
+  <h2>Det særlige</h2>
+  <div class="grid">
+    <div class="card"><h3>Living Tactical Terrain</h3>Kampen foregår præcis dér, hvor du står. Et diskret grid folder sig ud over vejen, broen eller kryptens gulv. Højde giver +2 på at ramme, mure, tønder og sten giver dækning, og sigtelinjer betyder noget.</div>
+    <div class="card"><h3>Terninger på bordet</h3>Initiativ, handlingspoint, bevægelse, reaktionsangreb, status-effekter og redningskast – alt afgjort med d20, og du ser hvert slag. Forhandl, snig dig forbi eller flygt, før stålet trækkes.</div>
+    <div class="card"><h3>The Oathbound System</h3>Aflæg eden til Askevogterne (monsterjagt) eller Det Gyldne Kompas (ekspeditioner og handel). Eder giver kontrakter, rang og fordele – og kan brydes, til en pris.</div>
+    <div class="card"><h3>The Chronicle Engine</h3>Røvere ved højlys dag, gravvogtere om natten, sumpvæsner i regn og tåge. En ryddet krypt bliver besat af gravrøvere. En reddet lærling giver dig nøglen til en boss. Alt skrives i selskabets krønike.</div>
+    <div class="card"><h3>Ét selskab, én verden</h3>Op til seks spillere online med invitationskode eller offentlige grupper, ready-check, chat, ping, handel, afstemninger og loot-lodtrækning. Serveren styrer turene – mister du forbindelsen, holder en forsvarende AI din helt i live.</div>
+    <div class="card"><h3>Living Painted Miniatures</h3>Bindingsværk, egetræ, patineret bronze, farvet glas og lilla Crownfall-krystaller. Varme kroer mod køligt månelys, og Den Knuste Krone på horisonten.</div>
+  </div>
+</section>
+
+<section>
+  <h2>Galleri</h2>
+  <div class="gal">
+    <figure><img src="media/kamp.png" alt="Taktisk kamp"><figcaption>Skjoldslag – gridet ligger direkte på terrænet.</figcaption></figure>
+    <figure><img src="media/moede.png" alt="Møde"><figcaption>Røverbaghold: kæmp, forhandl, snig eller flygt.</figcaption></figure>
+    <figure><img src="media/nat.png" alt="Kobberbro om natten"><figcaption>Kobberbros torv om natten.</figcaption></figure>
+    <figure><img src="media/ruiner.png" alt="Ruiner"><figcaption>Sankt Orins ruiner og en splint fra Crownfall.</figcaption></figure>
+    <figure><img src="media/dialog.png" alt="Dialog"><figcaption>Den Gyldne Lanterne – taget forsvinder, når du træder ind.</figcaption></figure>
+    <figure><img src="media/krypt.png" alt="Gravkrypten"><figcaption>Gravvogtere i Gravkrypten.</figcaption></figure>
+    <figure><img src="media/skab.png" alt="Karakterskaber"><figcaption>Skab din eventyrer: 4 racer, 4 klasser.</figcaption></figure>
+    <figure><img src="media/kamp2.png" alt="Kamp"><figcaption>Nightblade med snigangreb.</figcaption></figure>
+  </div>
+</section>
+
+<section class="how">
+  <h2>Sådan spiller du</h2>
+  <ul>
+    <li><kbd>W A S D</kbd> eller klik på jorden for at gå · hold <kbd>højre mus</kbd> for at dreje kameraet · hjulet zoomer · <kbd>Shift</kbd> lister.</li>
+    <li><kbd>E</kbd> taler, åbner kister og trækker i håndtag. Følg det gule <b>!</b> over hovedet på folk med opgaver.</li>
+    <li>I kamp: klik et felt for at gå, klik en fjende for at angribe, <kbd>1–9</kbd> evner, <kbd>F</kbd> forsvar, <kbd>Mellemrum</kbd> afslut tur.</li>
+    <li><kbd>I</kbd> rygsæk · <kbd>C</kbd> evner og talenter · <kbd>J</kbd> eventyrjournal · <kbd>M</kbd> kort · <kbd>Enter</kbd> chat · <kbd>G</kbd> ping.</li>
+    <li>Online: vælg <i>Online selskab</i>, opret et rum og del invitationskoden.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Prototypen indeholder</h2>
+  <div class="grid">
+    <div class="card"><h3>Verden</h3>Seks regioner af Veyrath: Ambermarken med byen Kobberbro, Tornskovens Dyb, Det Druknede Vidde, De Hule Tinder, Glasørkenen og Den Knuste Krone – forbundet af rejsesten. Seks bosættelser, 20 interessepunkter, dag-nat og vejr.</div>
+    <div class="card"><h3>Eventyr</h3>29 opgaver plus uendelige jagtkontrakter, 2 guilds, 8 butikker, 46 encounter-skabeloner på 142 spawnpunkter, 2 dungeons med gåde og fælder, 7 bosser – fra Ser Malrik til Kronens Skygge.</div>
+    <div class="card"><h3>Karakterer</h3>6 racer, 8 klasser, level 1–10 med 4 talenter pr. klasse, 24 klasseevner (inkl. tilkaldte åndeulve), 81 genstande i fem kvaliteter, 34 monstertyper, lejesvende på kroen.</div>
+  </div>
+</section>
+
+<section class="status">
+  <h2>Status</h2>
+  <table>
+    <tr><th>Version</th><td>Prototype v0.2 · 5. december 2026</td></tr>
+    <tr><th>Motor</th><td>Egen motor på three.js r160 (WebGL2), én selvstændig HTML-fil. Server: Node (lokalt) / Cloudflare Workers + Durable Objects (forberedt, ikke udgivet endnu).</td></tr>
+    <tr><th>Figurer</th><td>Quaternius Universal Base Characters + Animation Library (CC0), via dark-crawler-kit.</td></tr>
+    <tr><th>AI-værktøjer</th><td>Claude Opus 5.5 i Claude Code (kode, design, tekster, test).</td></tr>
+    <tr><th>Tokenforbrug</th><td>Ikke registreret.</td></tr>
+    <tr><th>Kendte mangler</th><td>Kun mandlige og kvindelige menneskekroppe med farvelagte outfits; ulve og edderkopper er procedurale; online-serveren kører lokalt indtil den udgives; touch-styring kommer senere.</td></tr>
+  </table>
+</section>
+<footer>OATHVEIL — Kingdoms of the Shattered Crown · BYDACOON · <a href="../index.html">Spil nu</a></footer>
+</body>
+</html>
